@@ -1,0 +1,79 @@
+# A.A.Avanca — Sistema de Gestão de Clube
+
+Sistema de gestão para um clube de formação desportiva, desenvolvido como aplicação web.
+
+> **Contexto:** Projeto desenvolvido no âmbito do Módulo de Redes de Computadores, Curso Profissional de Técnico de Gestão e Programação de Sistemas Informáticos (TGPSI), na Escola Secundária de Estarreja (01/2024).
+
+---
+
+## Funcionalidades
+
+### Utilizador (Geral)
+- Efetuar login e logout no sistema.
+- Visualizar os plantéis dos escalões existentes e os acessos que possui.
+- Aceder às áreas restritas (Jogador, Treinador ou Administrador) conforme os seus acessos.
+
+### Administrador
+- Gerir jogadores, treinadores e equipas.
+- Gerir mensalidades e salários.
+- Associar permissões de acesso (Jogador, Treinador, Administrador) às contas de utilizador registadas.
+
+### Jogador
+- Consultar os seus dados individuais de atleta.
+- Visualizar com maior detalhe os plantéis dos escalões a que pertence.
+- Consultar o estado e histórico de mensalidades pagas.
+
+### Treinador
+- Consultar os seus dados individuais de treinador.
+- Gerir e organizar o plantel da ou das equipas que orienta.
+- Consultar o histórico de receção de salários.
+
+### Lógica de Contas e Acessos
+O sistema suporta contas **exclusivas** (uso individual) ou **partilhadas** (utilizadas por mais de uma pessoa, onde cada perfil tem a sua credencial de acesso específica). Um mesmo utilizador pode acumular os papéis de Jogador, Treinador e Administrador simultaneamente. Por defeito, um novo utilizador não possui permissões até que um Administrador lhe associe um perfil existente na associação.
+
+---
+
+## Tecnologias Utilizadas
+- Linguagens (HTML, CSS, JavaScript, PHP (Conector MySQLi) e SQL)
+- Frameworks / Bibliotecas (Font Awesome)
+- Ferramentas (IDE - Sublime Text, Server - Apache, DBMS - MariaDB (XAMPP), DB Admin - phpMyAdmin e Browser - Google Chrome)
+
+---
+
+## Como Executar
+1. Transferir o projeto para a pasta pública do servidor local (ex: `C:\xampp\htdocs\avanca`).
+2. Iniciar os serviços no painel de controlo do XAMPP:
+   - Ativar o módulo Apache.
+   - Ativar o módulo MySQL (MariaDB).
+3. Configurar a Base de Dados:
+   - Aceder ao `http://localhost/phpmyadmin`.
+   - Criar uma nova base de dados (ex: `avanca`).
+   - Importar o ficheiro `avanca.sql` incluído no projeto.
+4. Executar a aplicação:
+   - Abrir o navegador e aceder a `http://localhost/avanca` (ou ao caminho correspondente à pasta criada).
+5. Conexão falhou:
+   - Abrir ficheiro `conecta.php` em `./config/conecta.php` a partir da raiz do projeto e mudar `hostname` (ex: `localhost`).
+
+---
+
+## Histórico do Projeto
+
+### Janeiro de 2024 (v1.0 — Entrega Académica)
+- Desenvolvimento completo das funcionalidades da aplicação.
+- Estrutura inicial sem organização de pastas ou documentação.
+- Código desenvolvido segundo a abordagem WET (Write Everything Twice), com repetição de blocos entre ficheiros.
+
+### Dezembro de 2026 (v1.1 — Refatoração e Documentação)
+- Organização básica dos ficheiros em diretórios.
+- Correção e atualização dos caminhos relativos (paths).
+- Atualização do script da base de dados (`avanca.sql`).
+- Criação da documentação (`README.md`).
+
+---
+
+## Melhorias Futuras
+- Aplicar o princípio DRY (Don't Repeat Yourself) para reutilização de código (ex: ficheiros de configuração e componentes partilhados).
+- Reorganizar a arquitetura do projeto seguindo padrões modernos de PHP (como MVC).
+- Implementar sistema de rotas definidas e protegidas.
+- Separar a lógica PHP da camada visual HTML (uso de templates).
+- Migrar o código procedural e `MySQLi` para POO (Programação Orientada a Objetos) e PDO.
