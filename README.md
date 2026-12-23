@@ -1,4 +1,4 @@
-# A. A. Avanca — Sistema de Gestão de Clube
+# A. A. Avanca (Sistema de Gestão de um Clube)
 
 Sistema de gestão para um clube de formação desportiva, desenvolvido como aplicação web.
 
