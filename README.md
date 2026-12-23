@@ -76,4 +76,4 @@ O sistema suporta contas **exclusivas** (uso individual) ou **partilhadas** (uti
 - Reorganizar a arquitetura do projeto seguindo padrões modernos de PHP (como MVC).
 - Implementar sistema de rotas definidas e protegidas.
 - Separar a lógica PHP da camada visual HTML (uso de templates).
-- Migrar o código procedural e `MySQLi` para POO (Programação Orientada a Objetos) e PDO.
+- Migrar o código atual e `MySQLi` para POO (Programação Orientada a Objetos) e PDO.
