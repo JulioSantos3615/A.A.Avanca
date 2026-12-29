@@ -89,12 +89,12 @@ O sistema suporta contas **exclusivas** (uso individual) ou **partilhadas** (uti
 
 ## Histórico do Projeto
 
-### Janeiro de 2024 (v1.0 — Entrega Académica)
+### Janeiro de 2024 (v1.0 - Entrega Académica)
 - Desenvolvimento completo das funcionalidades da aplicação.
 - Estrutura inicial sem organização de pastas ou documentação.
 - Código desenvolvido segundo a abordagem WET (Write Everything Twice), com repetição de blocos entre ficheiros.
 
-### Dezembro de 2026 (v1.1 — Refatoração e Documentação)
+### Dezembro de 2026 (v1.1 - Refatoração e Documentação)
 - Organização básica dos ficheiros em diretórios.
 - Correção e atualização dos caminhos relativos (paths).
 - Atualização do script da base de dados (`avanca.sql`).
