@@ -5,17 +5,17 @@ Sistema de gestão para um clube de formação desportiva, desenvolvido como apl
 <figure>
   <img width="1920" height="950" alt="Imagem da Página Inicial com Logo da Associação e Menu" src="https://github.com/user-attachments/assets/fc8c4266-1af6-491d-8334-90d15c5077a9" />
   <figcaption><i><b>Figura 1</b> - Página Inicial com Logo da Associação e Menu</i></figcaption>
-</figure><br>
+</figure><br><br>
 
 <figure>
   <img width="1920" height="713" alt="Imagem da Secção (SOBRE NÓS) - Informação Retirada do Antigo blogue da Associação" src="https://github.com/user-attachments/assets/5b0fe958-afb9-4041-bd5f-8e9405dd6273" />
   <figcaption><i><b>Figura 2</b> - Secção "SOBRE NÓS"<br>(Informação Retirada do Antigo blogue da Associação)</i></figcaption>
-</figure><br>
+</figure><br><br>
 
 <figure>
   <img width="1920" height="596" alt="Imagem do Rodapé da Página Inicial com Contactos e Hiperligações possivelmente interessantes" src="https://github.com/user-attachments/assets/cd9262a2-256d-400a-bf4c-07fc5530fc98" />
   <figcaption><i><b>Figura 3</b> - Rodapé da Página Inicial com Contactos e Hiperligações possivelmente interessantes</i></figcaption>
-</figure><br>
+</figure><br><br>
 
 > **Contexto:** Projeto desenvolvido no âmbito do Módulo de Redes de Computadores, Curso Profissional de Técnico de Gestão e Programação de Sistemas Informáticos (TGPSI), na Escola Secundária de Estarreja (01/2024).
 
