@@ -57,16 +57,33 @@ O sistema suporta contas **exclusivas** (uso individual) ou **partilhadas** (uti
 ## Como Executar
 1. Transferir o projeto para a pasta pública do servidor local (ex: `C:\xampp\htdocs\avanca`).
 2. Iniciar os serviços no painel de controlo do XAMPP:
-   - Ativar o módulo Apache.
-   - Ativar o módulo MySQL (MariaDB).
+  - Ativar o módulo Apache.
+  - Ativar o módulo MySQL (MariaDB).
 3. Configurar a Base de Dados:
-   - Aceder ao `http://localhost/phpmyadmin`.
-   - Criar uma nova base de dados (ex: `avanca`).
-   - Importar o ficheiro `avanca.sql` incluído no projeto.
+  - Aceder ao `http://localhost/phpmyadmin`.
+  - Criar uma nova base de dados (ex: `avanca`).
+  - Importar o ficheiro `avanca.sql` incluído no projeto.
 4. Executar a aplicação:
-   - Abrir o navegador e aceder a `http://localhost/avanca` (ou ao caminho correspondente à pasta criada).
+  - Abrir o navegador e aceder a `http://localhost/avanca` (ou ao caminho correspondente à pasta criada).
 5. Conexão falhou:
-   - Abrir ficheiro `conecta.php` em `./config/conecta.php` a partir da raiz do projeto e mudar `hostname` (ex: `localhost`).
+  - Abrir ficheiro `conecta.php` em `./config/conecta.php` a partir da raiz do projeto e mudar parâmetros (ex: o hostname atualmente definido como `127.0.0.1:3307` para `localhost`).
+6. Contas existentes na Base de Dados se importada através do ficheiro `avanca.sql`:
+  - Utilizador 1:
+    - **Nome de Utilizador**: `Utilizador`.
+    - **Password**: `12345678`.
+    - **Acessos:**
+      - *Sem Acessos*.
+  - Utilizador 2:
+    - **Nome de Utilizador**: `Administrador`.
+    - **Password**: `12345678`.
+    - **Acessos**:
+      - *Administrador*: `87654321`.
+  - Utilizador 3:
+    - **Nome de Utilizador**: `UtilizadorPolivalente`.
+    - **Password**: `12345678`.
+    - **Acessos**:
+      - *Jogador*: `4321`.
+      - *Treinador*: `1234`.
 
 ---
 
