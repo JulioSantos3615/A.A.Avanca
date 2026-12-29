@@ -13,8 +13,8 @@ Sistema de gestão para um clube de formação desportiva, desenvolvido como apl
 </figure><br><br>
 
 <figure>
-  <img width="1920" height="596" alt="Imagem do Rodapé da Página Inicial com Contactos e Hiperligações possivelmente interessantes" src="https://github.com/user-attachments/assets/cd9262a2-256d-400a-bf4c-07fc5530fc98" />
-  <figcaption><i><b>Figura 3</b> - Rodapé da Página Inicial com Contactos e Hiperligações possivelmente interessantes</i></figcaption>
+  <img width="1920" height="596" alt="Imagem do Rodapé da Página Inicial com Contactos e Outras Hiperligações" src="https://github.com/user-attachments/assets/cd9262a2-256d-400a-bf4c-07fc5530fc98" />
+  <figcaption><i><b>Figura 3</b> - Rodapé da Página Inicial com Contactos e Outras Hiperligações</i></figcaption>
 </figure><br><br>
 
 > **Contexto:** Projeto desenvolvido no âmbito do Módulo de Redes de Computadores, Curso Profissional de Técnico de Gestão e Programação de Sistemas Informáticos (TGPSI), na Escola Secundária de Estarreja (01/2024).
