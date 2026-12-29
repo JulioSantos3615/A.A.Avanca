@@ -2,6 +2,8 @@
 
 Sistema de gestão para um clube de formação desportiva, desenvolvido como aplicação web.
 
+> **Contexto:** Projeto desenvolvido no âmbito do Módulo de Redes de Computadores, Curso Profissional de Técnico de Gestão e Programação de Sistemas Informáticos (TGPSI), na Escola Secundária de Estarreja (01/2024).
+
 <figure>
   <img width="1920" height="950" alt="Imagem da Página Inicial com Logo da Associação e Menu" src="https://github.com/user-attachments/assets/fc8c4266-1af6-491d-8334-90d15c5077a9" />
   <figcaption><i><b>Figura 1</b> - Página Inicial com Logo da Associação e Menu</i></figcaption>
@@ -16,9 +18,6 @@ Sistema de gestão para um clube de formação desportiva, desenvolvido como apl
   <img width="1920" height="596" alt="Imagem do Rodapé da Página Inicial com Contactos e Outras Hiperligações" src="https://github.com/user-attachments/assets/cd9262a2-256d-400a-bf4c-07fc5530fc98" />
   <figcaption><i><b>Figura 3</b> - Rodapé da Página Inicial com Contactos e Outras Hiperligações</i></figcaption>
 </figure><br><br>
-
-> **Contexto:** Projeto desenvolvido no âmbito do Módulo de Redes de Computadores, Curso Profissional de Técnico de Gestão e Programação de Sistemas Informáticos (TGPSI), na Escola Secundária de Estarreja (01/2024).
-
 ---
 
 ## Funcionalidades
